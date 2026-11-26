@@ -1,0 +1,9 @@
+# Кнопка «Sponsor» в шапке всех репозиториев аккаунта RoBiN19666.
+# Репозиторий с собственным .github/FUNDING.yml эти ссылки переопределяет.
+#
+# Boosty — подписка, DonationAlerts — разовый донат.
+# Кавычки обязательны: в URL есть «:».
+
+custom:
+  - "https://boosty.to/robin19666"
+  - "https://www.donationalerts.com/r/robin19666"
